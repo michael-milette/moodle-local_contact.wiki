@@ -4,7 +4,7 @@ On this page you will find examples of web forms that are ready to cut and paste
 
 ***
 ## Minimal template form for Contact Form for Moodle
-This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as is or as a starting point for your own form.
+This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as a lead generation form or as a starting point for your own form.
 
     <form action="../../local/contact/index.php" method="post" class="template-form">
         <fieldset>
