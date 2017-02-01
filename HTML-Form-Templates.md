@@ -3,6 +3,25 @@ On this page you will find examples of web forms that are ready to cut and paste
 **Important:** Be sure to paste the following HTML code into the HTML view of the Moodle editor. Otherwise HTML codes will display on your page and the form will not work.
 
 ***
+## Minimal template form
+This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as is or as a starting point for your own form.
+
+    <form action="../../local/contact/index.php" method="post" class="template-form">
+        <fieldset>
+            <label for="name" id="namelabel">Your name <strong class="required">(required)</strong></label><br>
+            <input id="name" name="name" type="text" size="57" maxlength="45" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}"
+                    title="Minimum 3 letters/spaces." required="required" value=""><br>
+            <label for="email" id="emaillabel">Email address <strong class="required">(required)</strong></label><br>
+            <input id="email" name="email" type="email" size="57" maxlength="60" required="required" value=""><br>
+            <input type="hidden" id="sesskey" name="sesskey" value="">
+            <script>document.getElementById('sesskey').value = M.cfg.sesskey;</script>
+        </fieldset>
+        <div>
+            <input type="submit" name="submit" id="submit" value="Send">
+        </div>
+    </form>
+
+***
 ## Contact Us
 This form can be used on your site's Contact Us page.
 
@@ -88,3 +107,4 @@ This form enables students to request help for problems with the website.
             <input type="submit" name="submit" id="submit" value="Submit request for help">
         </div>
     </form>
+***
