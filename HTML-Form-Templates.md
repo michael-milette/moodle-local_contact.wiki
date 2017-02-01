@@ -82,8 +82,8 @@ This form enables students to request help for problems with the website.
                     title="Minimum 3 letters/spaces." required="required" value=""><br>
             <label for="email" id="emaillabel">Email address <strong class="required">(required)</strong></label><br>
             <input id="email" name="email" type="email" size="57" maxlength="60" required="required" value=""><br>
-            <label for="subject" id="subjectlabel">subject <strong class="required">(required)</strong></label>
-            <select id="subject" name="subject" required="required">
+            <label for="subject" id="subjectlabel">Subject <strong class="required">(required)</strong></label><br>
+            <select id="subject" name="subject" required="required"><br>
                 <option label="Choose a subject"></option>
                 <option>I can't change my password</option>
                 <option>I can't login</option>
@@ -92,12 +92,12 @@ This form enables students to request help for problems with the website.
                 <option value="System error">Something is not working the way it is supposed to</option>
                 <option value="Course">I am having difficulty accesssing a course or some course content</option>
                 <option value="Other reason">Other (please specify)</option>
-            </select>
-            <label for="specific_subject" id="specifylabel">Please indicate the specific subject or the name of the course&nbsp;<strong class="required">(required)</strong></label>
-            <input type="text" id="specific_subject" name="specific_subject" size="57" maxlength="80" required="required">
-            <label for="url" id="urllabel">Specify the URL address</label>
-            <input type="url" id="url" name="url" size="57" maxlength="80">
-            <label for="message" id="messagelabel">Description and step-by-step details on how to reproduce the issue <strong class="required">(required)</strong></label><br>
+            </select><br>
+            <label for="specific_subject" id="specifylabel">Specific subject or the name of the course&nbsp;<strong class="required">(required)</strong></label><br>
+            <input type="text" id="specific_subject" name="specific_subject" size="57" maxlength="80" required="required"><br>
+            <label for="url" id="urllabel">Specify the URL address</label><br>
+            <input type="url" id="url" name="url" size="57" maxlength="80"><br>
+            <label for="message" id="messagelabel">Description and step-by-step details on how to reproduce the issue&nbsp;<strong class="required">(required)</strong></label><br>
             <textarea id="message" name="message" rows="5" cols="58" minlength="5"
                     title="Minimum 5 characters." required="required"></textarea><br>
             <input type="hidden" id="sesskey" name="sesskey" value="">
