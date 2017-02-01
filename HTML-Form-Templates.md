@@ -1,6 +1,6 @@
 On this page you will find examples of web forms that are ready to cut and paste right into your Moodle site which has the Contact plugin for Moodle.
 
-**Important:** Be sure to paste it into the HTML view of your WYSIWYG editor. Otherwise the HTML codes will display on your page and the form will not work.
+**Important:** Be sure to paste the following HTML code into the HTML view of the Moodle editor. Otherwise HTML codes will display on your page and the form will not work.
 
 ***
 ## Contact Us
