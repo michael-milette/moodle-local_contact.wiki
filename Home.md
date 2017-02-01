@@ -4,11 +4,11 @@ The Contact Form plugin for Moodle processes information submitted through a web
 
 Examples uses for this plugin include:
 
-Contact us form.
-Support request form.
-Request a course form.
-Information request form.
-Lead generation form.
-Membership application form.
+* Contact us form.
+* Support request form.
+* Request a course form.
+* Information request form.
+* Lead generation form.
+* Membership application form.
 
 
