@@ -1,9 +1,9 @@
-On this page you will find examples of web forms that are ready to cut and paste right into your Moodle site which has the Contact plugin for Moodle.
+On this page you will find examples of web forms that are ready to cut and paste right into your Moodle site which has the Contact Form for Moodle plugin already installed.
 
 **Important:** Be sure to paste the following HTML code into the HTML view of the Moodle editor. Otherwise HTML codes will display on your page and the form will not work.
 
 ***
-## Minimal template form
+## Minimal template form for Contact Form for Moodle
 This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as is or as a starting point for your own form.
 
     <form action="../../local/contact/index.php" method="post" class="template-form">
@@ -22,7 +22,7 @@ This is a minimal template that you can use to create your own form. It includes
     </form>
 
 ***
-## Contact Us
+## Contact Us form for Contact Form for Moodle
 This form can be used on your site's Contact Us page.
 
     <form action="../../local/contact/index.php" method="post" class="contact-us-form">
@@ -47,7 +47,7 @@ This form can be used on your site's Contact Us page.
     </form>
 
 ***
-## Request a new course
+## Request a new course form for Contact Form for Moodle
 This form enables students to request the creation of a new course which is of interest to them.
 
     <form action="../../local/contact/index.php" method="post" class="new-course-request-form">
@@ -72,7 +72,7 @@ This form enables students to request the creation of a new course which is of i
     </form>
 
 ***
-## Support Request Form
+## Support request form for Contact Form for Moodle
 This form enables students to request help for problems with the website.
 
     <form action="../../local/contact/index.php" method="post" class="support-request-form">
@@ -107,4 +107,5 @@ This form enables students to request help for problems with the website.
             <input type="submit" name="submit" id="submit" value="Submit request for help">
         </div>
     </form>
+
 ***
