@@ -1,7 +1,7 @@
 Here are some common issues and solutions that you might encounter the first time you try to get a contact form working in Moodle.
 
 ## When you submit a form, you get an Error 404 Page (or Object) not found!
-The sample code included in the documentation for the Contact Form for Moodle plugin assumes that your Moodle installation is installed at the webroot of your domain or subdomain (example: moodle.example.com) and not in a folder (example: www.example.com/moodle/). If your site is installed in a folder of your webroot, you will need to modify the URL in the ACTION parameter of the FORM tag so that it reflects the location of local/contact/index.php plugin.
+The sample code included in the documentation for the Contact Form for Moodle plugin assumes that you are submitting the form from a Moodle page. If you are submitting it from a different type of plugin like an HTML block, you may need to modify the URL in the ACTION parameter of the FORM tag so that it reflects the location of local/contact/index.php plugin. In the future, we will be able to work around this through the use of the upcoming new filter_filtercodes plugin.
 
 ## When submitting a form, you get a blank screen or a message saying "Forbidden".
 Normally if there is anything wrong with your webform, you should see a message that says "Forbidden", not get a blank screen. In either case, you can uncover the cause of the error by enabling Developer Debug mode in Moodle and then trying your form again. This time you should see one or more messages appear that will tell you what's wrong with your webform.
