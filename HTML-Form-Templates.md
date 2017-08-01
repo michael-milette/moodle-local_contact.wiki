@@ -2,6 +2,8 @@ On this page you will find examples of web forms that are ready to cut and paste
 
 **Important:** Be sure to paste the following HTML code into the HTML view of the Moodle editor. Otherwise HTML codes will display on your page and the form will not work.
 
+The code on this page assumes your Moodle installation is installed at the webroot of your domain or subdomain (ex: moodle.example.com/, not www.example.com/moodle/). If this is not the case, you will need to modify the URL in the action parameter of the form tag so that it reflects the location of local/contact/index.php plugin.
+
 ***
 ## Minimal template form for Contact Form for Moodle
 This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as a lead generation form or as a starting point for your own form. This particular form is optimized fit in a side block.
