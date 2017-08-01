@@ -4,15 +4,14 @@ On this page you will find examples of web forms that are ready to cut and paste
 
 ***
 ## Minimal template form for Contact Form for Moodle
-This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as a lead generation form or as a starting point for your own form.
+This is a minimal template that you can use to create your own form. It includes the essentials required for Contact Form for Moodle to process the submission and send the email. Use this as a lead generation form or as a starting point for your own form. This particular form is optimized fit in a side block.
 
     <form action="../../local/contact/index.php" method="post" class="template-form">
         <fieldset>
             <label for="name" id="namelabel">Your name <strong class="required">(required)</strong></label><br>
-            <input id="name" name="name" type="text" size="57" maxlength="45" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}"
-                    title="Minimum 3 letters/spaces." required="required" value=""><br>
+            <input id="name" name="name" type="text" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}" title="Minimum 3 letters/spaces." required="required" value="" style="width:100%;"><br>
             <label for="email" id="emaillabel">Email address <strong class="required">(required)</strong></label><br>
-            <input id="email" name="email" type="email" size="57" maxlength="60" required="required" value=""><br>
+            <input id="email" name="email" type="email" required="required" value="" style="width:100%;"><br>
             <input type="hidden" id="sesskey" name="sesskey" value="">
             <script>document.getElementById('sesskey').value = M.cfg.sesskey;</script>
         </fieldset>
@@ -20,7 +19,6 @@ This is a minimal template that you can use to create your own form. It includes
             <input type="submit" name="submit" id="submit" value="Send">
         </div>
     </form>
-
 ***
 ## Contact Us form for Contact Form for Moodle
 This form can be used on your site's Contact Us page.
