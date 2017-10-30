@@ -109,7 +109,7 @@ This form enables students to request help for problems with the website.
     </form>
 
 ***
-## Email Attendance or Checkin
+## Email Attendance or Check-in
 If you don't mind taking attendance by having students email you, template is what you are looking for. Students need just click the "I'm here!" button and an email will be sent off to the site administrator. You can specify a different email address by using the recipient list feature. See **Configuring the List of Recipients** in the documentation. There is no name or email fields because this particular example assumes that is in a course where students are registered and logged in, not as guest.
 
     <form action="../../local/contact/index.php" method="post" class="template-form">
@@ -122,4 +122,6 @@ If you don't mind taking attendance by having students email you, template is wh
             <input type="submit" name="submit" id="submit" value="I'm here!">
         </div>
     </form>
+
+It offers a semi manual process to take attendance but it works in cases where you can't implement an Attendance type plugin like `Attendance` or `Auto Attendance`.
 ***
