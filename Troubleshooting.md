@@ -39,10 +39,10 @@ You probably didn't include the SCRIPT tag line in the form or the hidden "sessk
 There is an assumption going on here that people came from somewhere unlike a spambot that submits forms from nowhere. This is for your inbox protection.
 
 ### Unknown sender - invalid email address or the form field name is incorrect.
-Yes, we validate the from email address you type into a form. Fill in the form honestly and we will let you submit it. The name of the form field is important and required... unless you are logged-in in which case it is optional.
+We validate the "from" email address that you type into a form. Fill in the form honestly and we will let you submit it. The name of the form field `email` is important and required... unless you are logged-in in which case it is optional. If you can't get it to work, try pasting in one of the examples in a new Moodle page.
 
 ### Missing sender - invalid name or the form field name is incorrect
-Yes, we validate the from name too. Fill in the form honestly and we will let you submit it. The name of the form field is important and required... unless you are logged-in in which case it is optional.
+Yes, we validate the from name too. Fill in the form honestly and we will let you submit it. The name of the form field `name` is important and required... unless you are logged-in in which case it is optional. If you can't get it to work, try pasting in one of the examples in a new Moodle page.
 
 ### Bad sender - Email address is blacklisted.
 This will show up if your email address was blacklisted. Either don't deny the email address or use a different email address. The feature has not yet been implemented at the plugin level at the time of this writing so, if you are seeing this error message, there might be something really messed up with your Moodle installation.
