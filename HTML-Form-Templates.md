@@ -22,8 +22,8 @@ This is a minimal template that you can use to create your own form. It includes
         </div>
     </form>
 ***
-## Contact Us form for Contact Form for Moodle
-This form can be used on your site's Contact Us page.
+## Contact Us form for Contact Form for Moodle - With ReCAPTCHA
+This form can be used on your site's Contact Us page. It is exactly the same as the previous form except that it includes Moodle's ReCAPTCHA through the use of of the {recaptcha} tag from the FilterCodes plugin. See the documentation for more information.
 
     <form action="../../local/contact/index.php" method="post" class="contact-us-form">
         <fieldset>
@@ -40,6 +40,7 @@ This form can be used on your site's Contact Us page.
                     title="Minimum 5 characters." required="required"></textarea><br>
             <input type="hidden" id="sesskey" name="sesskey" value="">
             <script>document.getElementById('sesskey').value = M.cfg.sesskey;</script>
+            {recaptcha}
         </fieldset>
         <div>
             <input type="submit" name="submit" id="submit" value="Send">
