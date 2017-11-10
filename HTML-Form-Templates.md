@@ -2,7 +2,7 @@ On this page you will find examples of web forms that are ready to cut and paste
 
 **Important:** Be sure to paste the following HTML code into the HTML view of the Moodle editor. Otherwise HTML codes will display on your page and the form will not work.
 
-The sample code included in the documentation for the Contact Form for Moodle plugin assumes that you are submitting the form from a Moodle page at the root of the site. You may need to modify the URL in the ACTION parameter of the FORM tag so that it reflects the location of local/contact/index.php plugin. In the future, we will be able to work around this through the use of the upcoming new filter_filtercodes plugin.
+The sample code included in the documentation for the Contact Form for Moodle plugin assumes that you are submitting the form from a Moodle page at the root of the site. You may need to modify the URL in the ACTION parameter of the FORM tag so that it reflects the location of local/contact/index.php plugin. Alternatively, see the Contact Us with FilerCodes example.
 
 ***
 ## Minimal template form for Contact Form for Moodle
@@ -22,16 +22,24 @@ This is a minimal template that you can use to create your own form. It includes
         </div>
     </form>
 ***
-## Contact Us form for Contact Form for Moodle - With ReCAPTCHA
-This form can be used on your site's Contact Us page. It is exactly the same as the previous form except that it includes Moodle's ReCAPTCHA through the use of of the {recaptcha} tag from the FilterCodes plugin. See the documentation for more information.
+## Contact Us form with FilterCodes for Contact Form for Moodle
+This form can be used on your site's Contact Us page. It is exactly the same as the previous Contact Us form but makes use of tags from the FilterCodes plugin to perform some dynamic operations:
 
-    <form action="../../local/contact/index.php" method="post" class="contact-us-form">
+* Makes the form work regardless of where you put it on the site thanks to the {wwwroot} tag.
+* Automatically fill in the user's name {fullname} and email address {email} if they are logged-in
+* Automatically makes the name and email address fields read-only if the user is logged-in with the {readonly} tag.
+* Adds a ReCAPTCHA if the user is not logged-in thanks to the {recaptcha} tag.
+
+See the documentation for more information.
+
+    <form action="{wwwroot}/local/contact/index.php" method="post" class="contact-us-form">
         <fieldset>
             <label for="name" id="namelabel">Your name <strong class="required">(required)</strong></label><br>
             <input id="name" name="name" type="text" size="57" maxlength="45" pattern="[A-zÀ-ž]([A-zÀ-ž\s]){2,}"
-                    title="Minimum 3 letters/spaces." required="required" value=""><br>
+                    title="Minimum 3 letters/spaces." required="required" {readonly} value="{fullname}"><br>
             <label for="email" id="emaillabel">Email address <strong class="required">(required)</strong></label><br>
-            <input id="email" name="email" type="email" size="57" maxlength="60" required="required" value=""><br>
+            <input id="email" name="email" type="email" size="57" maxlength="60" 
+                    required="required" {readonly} value="{email}"><br>
             <label for="subject" id="subjectlabel">Subject <strong class="required">(required)</strong></label><br>
             <input id="subject" name="subject" type="text" size="57" maxlength="80" minlength="5"
                     title="Minimum 5 characters." required="required"><br>
@@ -46,6 +54,8 @@ This form can be used on your site's Contact Us page. It is exactly the same as 
             <input type="submit" name="submit" id="submit" value="Send">
         </div>
     </form>
+
+For more information on using the FilterCodes appearing in this example, see the [FilterCodes documentation](https://github.com/michael-milette/moodle-filter_filtercodes/blob/master/README.md).
 
 ***
 ## Request a new course form for Contact Form for Moodle
