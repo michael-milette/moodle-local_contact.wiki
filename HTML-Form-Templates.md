@@ -23,14 +23,14 @@ This is a minimal template that you can use to create your own form. It includes
     </form>
 ***
 ## Contact Us form with FilterCodes for Contact Form for Moodle
-This form can be used on your site's Contact Us page. It is exactly the same as the previous Contact Us form but makes use of tags from the FilterCodes plugin to perform some dynamic operations:
+This form can be used on your site's Contact Us page. It is exactly the same as the [example form in the documentation}(https://github.com/michael-milette/moodle-filter_filtercodes/blob/master/README.md#usage) but makes use of tags from the FilterCodes plugin to perform some dynamic operations:
 
 * Makes the form work regardless of where you put it on the site thanks to the {wwwroot} tag.
 * Automatically fill in the user's name {fullname} and email address {email} if they are logged-in
 * Automatically makes the name and email address fields read-only if the user is logged-in with the {readonly} tag.
 * Adds a ReCAPTCHA if the user is not logged-in thanks to the {recaptcha} tag.
 
-See the documentation for more information.
+For more information. see the [Contact Form for Moodle documentation](https://github.com/michael-milette/moodle-local_contact/blob/master/README.md).
 
     <form action="{wwwroot}/local/contact/index.php" method="post" class="contact-us-form">
         <fieldset>
@@ -55,7 +55,7 @@ See the documentation for more information.
         </div>
     </form>
 
-For more information on using the FilterCodes appearing in this example, see the [FilterCodes documentation](https://github.com/michael-milette/moodle-filter_filtercodes/blob/master/README.md).
+For more information on using the FilterCodes appearing in this example, see the [FilterCodes documentation](https://github.com/michael-milette/moodle-filter_filtercodes/blob/master/README.md#usage).
 
 ***
 ## Request a new course form for Contact Form for Moodle
