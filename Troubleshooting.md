@@ -6,8 +6,6 @@ The sample code included in the documentation for the Contact Form for Moodle pl
 ## When submitting a form, you get a blank screen, a message saying "Forbidden" or it just doesn't work.
 Normally if there is anything wrong with your webform, you should see a message that says "Forbidden", not get a blank screen. Regardless, you can uncover the cause of the error by enabling Developer Debug mode in Moodle and then trying to send a message through your form again. This time you should see one or more messages appear that will tell you what's wrong with your webform.
 
-To enable debugging, login to your site as a Moodle administrator and navigate to Site Administration > Development > Debugging. 
-
 To enable debugging, login to your site as a Moodle Administrator and navigate to **Home** > **Site Administration** > **Development** > **Debugging**. Next, set **Debugging Messages** to **DEVELOPER: Extra Moodle debug messages for Developers** and make sure the box next to "Display debug messages" is checked if you want to see the errors on your screen. Otherwise they just end up in your log file. Scroll down to the bottom of the page and click the **Save changes** button.
 
 **IMPORTANT NOTE:** This will cause extra debugging messages to appear across your whole site for all users. If this is a live site, do this when no one is using the site. Either way, be sure to set Debugging Messages** back to **NONE** as soon as you are done.
