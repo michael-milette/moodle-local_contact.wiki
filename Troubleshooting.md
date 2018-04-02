@@ -1,14 +1,14 @@
 Here are some common issues and solutions that you might encounter the first time you try to get a contact form working in Moodle.
 
 ## When you submit a form, you get an Error 404 Page (or Object) not found!
-The sample code included in the documentation for the Contact Form for Moodle plugin assumes that you are submitting the form from a Moodle page. If you are submitting it from a different type of plugin like an HTML block, you may need to modify the URL in the ACTION parameter of the FORM tag so that it reflects the location of local/contact/index.php plugin. In the future, we will be able to work around this through the use of the upcoming new filter_filtercodes plugin.
+The sample code included in the documentation for the Contact Form for Moodle plugin assumes that you are submitting the form from a Moodle page. If you are submitting it from a different type of plugin like an HTML block, you may need to modify the URL in the ACTION parameter of the FORM tag so that it reflects the location of local/contact/index.php plugin. You can avoid this problem completely by using the {wwwroot} tag from the FilterCodes plugin if installed and activated. See an example on [how to use the {wwwroot} tag](https://github.com/michael-milette/moodle-local_contact/wiki/HTML-Form-Templates#contact-us-form-with-filtercodes-for-contact-form-for-moodle) with Contact Form.
 
 ## When submitting a form, you get a blank screen, a message saying "Forbidden" or it just doesn't work.
 Normally if there is anything wrong with your webform, you should see a message that says "Forbidden", not get a blank screen. Regardless, you can uncover the cause of the error by enabling Developer Debug mode in Moodle and then trying to send a message through your form again. This time you should see one or more messages appear that will tell you what's wrong with your webform.
 
 To enable debugging, login to your site as a Moodle Administrator and navigate to **Home** > **Site Administration** > **Development** > **Debugging**. Next, set **Debugging Messages** to **DEVELOPER: Extra Moodle debug messages for Developers** and make sure the box next to "Display debug messages" is checked if you want to see the errors on your screen. Otherwise they just end up in your log file. Scroll down to the bottom of the page and click the **Save changes** button.
 
-**IMPORTANT NOTE:** This will cause extra debugging messages to appear across your whole site for all users. If this is a live site, do this when no one is using the site. Either way, be sure to set Debugging Messages** back to **NONE** as soon as you are done.
+**IMPORTANT NOTE:** This will cause extra debugging messages to appear across your whole site for all users. If this is a live site, do this when no one is using the site. Either way, be sure to set **Debugging Messages** back to **NONE** as soon as you are done.
 
 If there is a problem with your form, you should see some extra information which will either be helpful or that you can use to find an answer in the documentation. If not, go back to the Debugging page and check the box for **Debug email sending** and try again. Don't forget to go back and uncheck this box too.
 
